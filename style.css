@@ -1,0 +1,159 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f1f5f9;
+}
+
+/* LOGIN */
+
+.login{
+    width:350px;
+    background:white;
+    margin:100px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.login h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.tombol{
+    width:100%;
+    padding:10px;
+    background:#2563eb;
+    border:none;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.tombol:hover{
+    background:#1d4ed8;
+}
+
+/* DASHBOARD */
+
+/* MAIN CONTENT */
+.main-content{
+    margin-left: 240px;
+    padding: 30px;
+    background: #f4f7fb;
+    min-height: 100vh;
+}
+
+/* TOPBAR */
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h1{
+    font-size: 38px;
+    color: #222;
+}
+
+.topbar p{
+    color: gray;
+}
+
+/* CLOCK */
+.clock{
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    font-weight: bold;
+}
+
+/* CARD */
+.card-container{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: nowrap; /* biar sejajar */
+}
+
+.card{
+    width: 230px; /* ukuran card */
+    padding: 25px;
+    border-radius: 18px;
+    color: white;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.blue{
+    background: linear-gradient(135deg,#3b82f6,#2563eb);
+}
+
+.green{
+    background: linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.orange{
+    background: linear-gradient(135deg,#f59e0b,#ea580c);
+}
+
+.red{
+    background: linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.card h3{
+    margin-bottom: 10px;
+}
+
+.card h1{
+    font-size: 40px;
+}
+
+/* FORM */
+.form-box{
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+input, textarea{
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+}
+
+/* BUTTON */
+button{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1d4ed8;
+}
